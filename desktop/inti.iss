@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{F8238CC8-584D-577F-A198-D8F49237A317}
 AppName=Inti
 AppVersion={#AppVersion}
 AppVerName=Inti {#AppVersion}
